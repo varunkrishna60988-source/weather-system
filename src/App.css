@@ -1,0 +1,284 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080f20;
+  color: #f5f7ff;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.app {
+  width: min(1050px, 90%);
+  margin: auto;
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 0;
+}
+
+.brand {
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.live-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #65e6bd;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 10px 35px;
+}
+
+.eyebrow {
+  color: #72baff;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.08;
+  margin: 18px 0;
+}
+
+.subtitle, .feels {
+  color: #9ba9c2;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 540px;
+  margin: 30px auto 0;
+  padding: 8px 9px 8px 20px;
+  border: 1px solid #34435f;
+  background: #141f35;
+  border-radius: 15px;
+}
+
+.search-box span {
+  font-size: 25px;
+  color: #8fa7c9;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 15px;
+}
+
+.search-box button {
+  border: none;
+  border-radius: 10px;
+  padding: 13px 22px;
+  background: #5c91ff;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #78a4ff;
+}
+
+.search-box button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.error {
+  color: #ff9292;
+  margin-top: 20px;
+}
+
+.loading {
+  text-align: center;
+  color: #a8c7ff;
+  padding: 35px;
+}
+
+.weather-content {
+  padding: 20px 0 50px;
+}
+
+.current-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(120deg, #244e83, #24345f 65%, #493d76);
+  border-radius: 25px;
+  padding: 35px 45px;
+  min-height: 260px;
+  box-shadow: 0 20px 55px #0003;
+}
+
+.current-card h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  margin: 12px 0 5px;
+}
+
+.condition {
+  color: #c8d8f4;
+}
+
+.temperature {
+  font-family: 'Outfit', sans-serif;
+  font-size: 76px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.temperature span {
+  font-size: 35px;
+  vertical-align: top;
+}
+
+.weather-icon {
+  font-size: 105px;
+  padding: 15px;
+}
+
+.section-title {
+  font-family: 'Outfit', sans-serif;
+  margin: 38px 0 18px;
+  font-size: 22px;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.highlight-card, .forecast-card {
+  background: #131e33;
+  border: 1px solid #263650;
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.highlight-card > span {
+  font-size: 27px;
+}
+
+.highlight-card p {
+  color: #9ba9c2;
+  font-size: 13px;
+}
+
+.highlight-card strong {
+  font-size: 22px;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 13px;
+}
+
+.forecast-card {
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.forecast-card p {
+  color: #a9b7ce;
+}
+
+.forecast-card span {
+  display: block;
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.forecast-card strong {
+  display: block;
+  font-size: 23px;
+}
+
+.forecast-card small {
+  display: block;
+  color: #9ba9c2;
+  margin-top: 7px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 65px 10px;
+  color: #9ba9c2;
+}
+
+.empty-state span {
+  font-size: 55px;
+}
+
+.empty-state h3 {
+  color: white;
+}
+
+footer {
+  text-align: center;
+  color: #74839e;
+  font-size: 12px;
+  padding: 35px 0;
+}
+
+@media (max-width: 650px) {
+  .hero {
+    padding-top: 35px;
+  }
+
+  .current-card {
+    padding: 25px 20px;
+  }
+
+  .temperature {
+    font-size: 60px;
+  }
+
+  .weather-icon {
+    font-size: 65px;
+  }
+
+  .highlights {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .forecast {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .forecast-card:last-child {
+    grid-column: span 2;
+  }
+
+  .search-box {
+    padding-left: 12px;
+  }
+
+  .search-box button {
+    padding: 12px;
+  }
+}
